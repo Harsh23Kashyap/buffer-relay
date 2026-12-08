@@ -1,0 +1,10697 @@
+{
+  "schema": "checkpoint-input-v1",
+  "contexts": [
+    {
+      "id": 1,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 2,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 3,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 4,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 5,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 6,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 7,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 8,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 9,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 10,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 11,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 12,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 13,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 14,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 15,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 16,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 17,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 18,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 19,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 20,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 21,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 22,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 23,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 24,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 25,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 26,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 27,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 28,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 29,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 30,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 31,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 32,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 33,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 34,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 35,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 36,
+      "hops": 2,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 37,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 38,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 39,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 40,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 41,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 42,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 43,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 44,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 45,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 46,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 47,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 48,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 49,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 50,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 51,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 52,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 53,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 54,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 55,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 56,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 57,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 58,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 59,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 60,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 61,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 62,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 63,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 64,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 65,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 66,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 67,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 68,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 69,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 70,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 71,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 72,
+      "hops": 2,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 73,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 74,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 75,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 76,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 77,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 78,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 79,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 80,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 81,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 82,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 83,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 84,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 85,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 86,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 87,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 88,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 89,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 90,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 91,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 92,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 93,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 94,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 95,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 96,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 97,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 98,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 99,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 100,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 101,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 102,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 103,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 104,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 105,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 106,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 107,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 108,
+      "hops": 2,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 109,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 110,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 111,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 112,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 113,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 114,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 115,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 116,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 117,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 118,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 119,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 120,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 121,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 122,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 123,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 124,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 125,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 126,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 127,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 128,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 129,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 130,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 131,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 132,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 133,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 134,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 135,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 136,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 137,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 138,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 139,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 140,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 141,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 142,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 143,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 144,
+      "hops": 3,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 145,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 146,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 147,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 148,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 149,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 150,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 151,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 152,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 153,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 154,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 155,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 156,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 157,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 158,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 159,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 160,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 161,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 162,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 163,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 164,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 165,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 166,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 167,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 168,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 169,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 170,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 171,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 172,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 173,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 174,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 175,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 176,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 177,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 178,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 179,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 180,
+      "hops": 3,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 181,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 182,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 183,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 184,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 185,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 186,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 187,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 188,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 189,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 190,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 191,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 192,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 193,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 194,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 195,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 196,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 197,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 198,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 199,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 200,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 201,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 202,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 203,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 204,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 205,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 206,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 207,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 208,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 209,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 210,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 211,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 212,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 213,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 214,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 215,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 216,
+      "hops": 3,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        64,
+        64,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 217,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 218,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 219,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 220,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 221,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 222,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 223,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 224,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 225,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 226,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 227,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 228,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 229,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 230,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 231,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 232,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 233,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 234,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 235,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 236,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 237,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 238,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 239,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 240,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 241,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 242,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 243,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 244,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 245,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 246,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 247,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 248,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 249,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 250,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 251,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 252,
+      "hops": 4,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 253,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 254,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 255,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 256,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 257,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 258,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 259,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 260,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 261,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 262,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 263,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 264,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 265,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 266,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 267,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 268,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 269,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 270,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 271,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 272,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 273,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 274,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 275,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 276,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 277,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 278,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 279,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 280,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 281,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 282,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 283,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 284,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 285,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 286,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 287,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 288,
+      "hops": 4,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 289,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 290,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 291,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 292,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 293,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 294,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 295,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 296,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 297,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 298,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 299,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 300,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 301,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 302,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 303,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 304,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 305,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 306,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 307,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 308,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 309,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 310,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 311,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 312,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 313,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 314,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 315,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 316,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 317,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 318,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 319,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 320,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 321,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 322,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 323,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 324,
+      "hops": 4,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        64,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 325,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 326,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 327,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 328,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 329,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 330,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 331,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 332,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 333,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 334,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 335,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 336,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 337,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 338,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 339,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 340,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 341,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 342,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 343,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 344,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 345,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 346,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 347,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 348,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 349,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 350,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 351,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 352,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 353,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 354,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 355,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 356,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 357,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 358,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 359,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 360,
+      "hops": 6,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 361,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 362,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 363,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 364,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 365,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 366,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 367,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 368,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 369,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 370,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 371,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 372,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 373,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 374,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 375,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 376,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 377,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 378,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 379,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 380,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 381,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 382,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 383,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 384,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 385,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 386,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 387,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 388,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 389,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 390,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 391,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 392,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 393,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 394,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 395,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 396,
+      "hops": 6,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 397,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 398,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 399,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 400,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 401,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 402,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 403,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 404,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 405,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 406,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 407,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 408,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 409,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 410,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 411,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 412,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 413,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 414,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 415,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 416,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 417,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 418,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 419,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 420,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 421,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 422,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 423,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 424,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 425,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 426,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 427,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 428,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 429,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 430,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 431,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 432,
+      "hops": 6,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        64,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 433,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 434,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 435,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 436,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 437,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 438,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 439,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 440,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 441,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 442,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 443,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 444,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 445,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 446,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 447,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 448,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 449,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 450,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 451,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 452,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 453,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 454,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 455,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 456,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 457,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 458,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 459,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 460,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 461,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 462,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 463,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 464,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 465,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 466,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 467,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 468,
+      "hops": 8,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 469,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 470,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 471,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 472,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 473,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 474,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 475,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 476,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 477,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 478,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 479,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 480,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 481,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 482,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 483,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 484,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 485,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 486,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 487,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 488,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 489,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 490,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 491,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 492,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 493,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 494,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 495,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 496,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 497,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 498,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 499,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 500,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 501,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 502,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 503,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 504,
+      "hops": 8,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 505,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 506,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 507,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 508,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 509,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 510,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 511,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 512,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 513,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 514,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 515,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 516,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 517,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 518,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 519,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 520,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 521,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 522,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 523,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 524,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 525,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 526,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 527,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 528,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 529,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 530,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 531,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 532,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 533,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 534,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 535,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 536,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 537,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 538,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 539,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 540,
+      "hops": 8,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 541,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 542,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 543,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 544,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 545,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 546,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 547,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 548,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 549,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 550,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 551,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 552,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 553,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 554,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 555,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 556,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 557,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 558,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 559,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 560,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 561,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 562,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 563,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 564,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 565,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 566,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 567,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 568,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 569,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 570,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 571,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 572,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 573,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 574,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 575,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 576,
+      "hops": 10,
+      "packet_bytes": 16,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 577,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 578,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 579,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 580,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 581,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 582,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 583,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 584,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 585,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 586,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 587,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 588,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 589,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 590,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 591,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 592,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 593,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 594,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 595,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 596,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 597,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 598,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 599,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 600,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 601,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 602,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 603,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 604,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 605,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 606,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 607,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 608,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 609,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 610,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 611,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 612,
+      "hops": 10,
+      "packet_bytes": 32,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 613,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 614,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 615,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 616,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 617,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 618,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 619,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 620,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 621,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 622,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 623,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 624,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 1,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 625,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 626,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 627,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 628,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 629,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 630,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 631,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 632,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 633,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 634,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 635,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 636,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 4,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 637,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 638,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 639,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "unit",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 640,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 641,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 642,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "coarse",
+      "quantum_bytes": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 643,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 644,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 645,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "alternating",
+      "quantum_bytes": [
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    },
+    {
+      "id": 646,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "1"
+    },
+    {
+      "id": 647,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "5/4"
+    },
+    {
+      "id": 648,
+      "hops": 10,
+      "packet_bytes": 64,
+      "header_bytes": 8,
+      "profile": "middle-coarse",
+      "quantum_bytes": [
+        16,
+        1,
+        1,
+        1,
+        1,
+        64,
+        1,
+        1,
+        1,
+        1,
+        16
+      ],
+      "cap_multiplier": "2"
+    }
+  ]
+}
