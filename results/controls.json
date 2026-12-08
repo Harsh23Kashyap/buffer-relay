@@ -1,0 +1,171 @@
+{
+  "known": [
+    {
+      "hops": 2,
+      "packet": 16,
+      "header": 4,
+      "quantum": [
+        16,
+        1,
+        16
+      ],
+      "pattern": "S",
+      "expected": [
+        32,
+        32,
+        1024
+      ],
+      "passed": true
+    },
+    {
+      "hops": 2,
+      "packet": 16,
+      "header": 4,
+      "quantum": [
+        16,
+        1,
+        16
+      ],
+      "pattern": "C",
+      "expected": [
+        20,
+        36,
+        656
+      ],
+      "passed": true
+    },
+    {
+      "hops": 1,
+      "packet": 16,
+      "header": 4,
+      "quantum": [
+        16,
+        16
+      ],
+      "pattern": "",
+      "expected": [
+        16,
+        32,
+        512
+      ],
+      "passed": true
+    },
+    {
+      "hops": 2,
+      "packet": 16,
+      "header": 16,
+      "quantum": [
+        16,
+        1,
+        16
+      ],
+      "pattern": "C",
+      "expected": [
+        32,
+        48,
+        1280
+      ],
+      "passed": true
+    },
+    {
+      "hops": 2,
+      "packet": 16,
+      "header": 4,
+      "quantum": [
+        16,
+        64,
+        16
+      ],
+      "pattern": "C",
+      "expected": [
+        20,
+        96,
+        1856
+      ],
+      "passed": true
+    },
+    {
+      "hops": 3,
+      "packet": 16,
+      "header": 4,
+      "quantum": [
+        16,
+        1,
+        1,
+        16
+      ],
+      "pattern": "CC",
+      "expected": [
+        24,
+        40,
+        800
+      ],
+      "passed": true
+    },
+    {
+      "case": "release before acquire at16, no transient48byte peak",
+      "passed": true
+    }
+  ],
+  "mutants": [
+    {
+      "kind": "tail_release",
+      "rejected": true
+    },
+    {
+      "kind": "rounding",
+      "rejected": true
+    },
+    {
+      "kind": "ack_retention",
+      "rejected": true
+    },
+    {
+      "kind": "peak_overlap",
+      "rejected": true
+    },
+    {
+      "kind": "optimum_choice",
+      "rejected": true
+    },
+    {
+      "kind": "cap_admission",
+      "rejected": true
+    }
+  ],
+  "malformed": [
+    {
+      "field": "hops",
+      "rejected": true
+    },
+    {
+      "field": "header_bytes",
+      "rejected": true
+    },
+    {
+      "field": "quantum_bytes",
+      "rejected": true
+    },
+    {
+      "field": "quantum_bytes",
+      "rejected": true
+    },
+    {
+      "field": "cap_multiplier",
+      "rejected": true
+    }
+  ],
+  "properties": {
+    "byte_time_scale": 2592,
+    "pure_store_reversal": 648,
+    "idle_cut_latency_identity": 648,
+    "store_latency_identity": 648,
+    "cap_nesting": 432
+  },
+  "replay": {
+    "byte_identical": true,
+    "elapsed_seconds": 1.1663889589981409,
+    "sha256": "9e8444e4da19a03932242edb94ad3bcb2adc61f20715924d529e3ecaa5fa76f0"
+  },
+  "note": "No prescribed production/checker/control failure observed; corruptions and malformed cases are deliberate rejection controls."
+}

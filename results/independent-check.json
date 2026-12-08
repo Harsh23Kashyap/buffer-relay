@@ -1,0 +1,9 @@
+{
+  "contexts": 648,
+  "candidate_metrics_checked": 74088,
+  "distinct_byte_clock_simulations": 24678,
+  "selected_receipts": 2592,
+  "all_candidate_completion_peak_area_and_all_selected_fields_events_optima_ties_checked": true,
+  "summary_exact_match": true,
+  "method": "Independent integer byte-clock forwarding and ACK state machine, bitmask enumeration; no production imports"
+}

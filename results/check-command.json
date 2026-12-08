@@ -1,0 +1,8 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "research/check_study.py"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 6.973628291998466
+}

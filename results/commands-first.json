@@ -1,0 +1,9 @@
+{
+  "command": [
+    "/opt/homebrew/opt/python@3.14/bin/python3.14",
+    "research/study.py"
+  ],
+  "returncode": 0,
+  "elapsed_seconds": 1.2510347089992138,
+  "at": "2026-12-08T05:27:47.859570+00:00"
+}
